@@ -1,0 +1,6 @@
+[
+  { "name": "1-play.jpg", "query": "?shot=play&seed=7" },
+  { "name": "2-exit.jpg", "query": "?shot=exit&seed=7" },
+  { "name": "3-complete.jpg", "query": "?shot=complete&seed=7" },
+  { "name": "4-level3.jpg", "query": "?shot=level3&seed=7" }
+]
